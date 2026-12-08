@@ -12,6 +12,7 @@ dist/
 
 # Data / caches
 data/
+chroma_db/
 *.log
 
 # Editors / OS
